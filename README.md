@@ -2,7 +2,7 @@
 [![rank](https://make.fun/badge/news-image-20261127/chuck147147/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 [![reward](https://make.fun/badge/news-image-20261127/chuck147147/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
-The Daily Ledger is an original 1024×1024 illustrated broadsheet for Friday 27 November 2026. A hand-coded SVG courtroom leads twelve world-news stories and a climate strip, in black, gold and deep red on cream newsprint. All artwork and layout were written for this entry; no downloaded assets or starter files were used.
+The Daily Ledger is an original 1024×1024 illustrated broadsheet for Friday 27 November 2026. A hand-coded SVG courtroom leads eleven world-news stories and a climate strip, in black, gold and deep red on cream newsprint. All artwork and layout were written for this entry; no downloaded assets or starter files were used.
 
 Render with `node render.mjs`, then run using Node 22:
 
